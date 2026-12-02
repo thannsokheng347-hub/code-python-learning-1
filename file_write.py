@@ -1,0 +1,7 @@
+File = open("C:/Users/User/OneDrive/Documents/student name.txt","w")
+File.write("hello kity \nhello virak")
+File.close()
+File = open("C:/Users/User/OneDrive/Documents/student name.txt","r")
+print(File.read())
+File.close()
+File = open("C:/Users/User/OneDrive/Documents/student name.txt","a")
